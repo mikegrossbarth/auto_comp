@@ -1,0 +1,18 @@
+{
+  "createdAt": "2026-06-01T21:20:30.391Z",
+  "sourceWorkbook": "C:/Users/User/Downloads/Blez x mikey MASTER SHEET.xlsx",
+  "sourceSheet": "612026",
+  "targetValueColumn": "Value",
+  "totalBlankValueRows": 49,
+  "totalRunnableRows": 49,
+  "totalSkippedRows": 0,
+  "rows": [
+    {
+      "excelRow": 3,
+      "certNumber": "101110272",
+      "grader": "PSA",
+      "cardTitle": "2023 SELECT VICTOR WEMBANYAMA ORANGE FLASH PSA 10"
+    }
+  ],
+  "skipped": []
+}

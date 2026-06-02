@@ -1,0 +1,306 @@
+{
+  "createdAt": "2026-06-01T20:49:49.227Z",
+  "sourceWorkbook": "C:/Users/User/Downloads/Blez x mikey MASTER SHEET.xlsx",
+  "sourceSheet": "612026",
+  "targetValueColumn": "Value",
+  "totalBlankValueRows": 49,
+  "totalRunnableRows": 49,
+  "totalSkippedRows": 0,
+  "rows": [
+    {
+      "excelRow": 3,
+      "certNumber": "101110272",
+      "grader": "PSA",
+      "cardTitle": "2023 SELECT VICTOR WEMBANYAMA ORANGE FLASH PSA 10"
+    },
+    {
+      "excelRow": 4,
+      "certNumber": "74734470",
+      "grader": "PSA",
+      "cardTitle": "2021 PRIZM MOSES MOODY GOLD PRIZM ROOKIE SIG ROOKIE AUTO PSA 10"
+    },
+    {
+      "excelRow": 5,
+      "certNumber": "124961720",
+      "grader": "PSA",
+      "cardTitle": "2018 PANINI PRIZM LUKA DONCIC MOSAIC PSA 9"
+    },
+    {
+      "excelRow": 6,
+      "certNumber": "63610324",
+      "grader": "PSA",
+      "cardTitle": "2020 PANINI DONRUSS OPTIC JUSTIN HERBERT HOLO PSA 10"
+    },
+    {
+      "excelRow": 7,
+      "certNumber": "93545408",
+      "grader": "PSA",
+      "cardTitle": "2023 PRIZM VICTOR WEMBANYAMA RED ICE RC PSA 10"
+    },
+    {
+      "excelRow": 8,
+      "certNumber": "95752875",
+      "grader": "PSA",
+      "cardTitle": "2023 DONRUSS OPTIC VICTOR WEMBANYAMA HOLO THE ROOKIES PSA 10"
+    },
+    {
+      "excelRow": 9,
+      "certNumber": "67531053",
+      "grader": "PSA",
+      "cardTitle": "1999 UD CENTURY LEGEND BARRY BONDS EPIC SIGNATURES PSA 7"
+    },
+    {
+      "excelRow": 10,
+      "certNumber": "138844274",
+      "grader": "PSA",
+      "cardTitle": "2024 PRIZM DECA STEPHEN CURRY BLUE PRIZM PSA 10"
+    },
+    {
+      "excelRow": 11,
+      "certNumber": "130986877",
+      "grader": "PSA",
+      "cardTitle": "2023 PRIZM STEPHEN CURRY WHITE PRIZM PSA 10"
+    },
+    {
+      "excelRow": 12,
+      "certNumber": "65442883",
+      "grader": "PSA",
+      "cardTitle": "2021 PRIZM JONATHAN KUMINGA GOLD PRIZM ROOKIE SIG PSA 9"
+    },
+    {
+      "excelRow": 13,
+      "certNumber": "135566362",
+      "grader": "PSA",
+      "cardTitle": "1987 FLEER MICHAEL JORDAN GUARD-FORWARD PSA 4"
+    },
+    {
+      "excelRow": 14,
+      "certNumber": "149373046",
+      "grader": "PSA",
+      "cardTitle": "2024 PRIZM STEPHON CASTLE KALEIDOSCOPIC-ORANGE PRIZM PSA 10"
+    },
+    {
+      "excelRow": 15,
+      "certNumber": "148091416",
+      "grader": "PSA",
+      "cardTitle": "2024 PRIZM BLACK CADE CUNNINGHAM AUTOGRAPH PSA 10"
+    },
+    {
+      "excelRow": 16,
+      "certNumber": "104517522",
+      "grader": "PSA",
+      "cardTitle": "2023 PRIZM DECA BRANDIN PODZIEMSKI MOJO PRIZM PSA 8"
+    },
+    {
+      "excelRow": 17,
+      "certNumber": "95996897",
+      "grader": "PSA",
+      "cardTitle": "2020 PANINI MOSAIC CEEDEE LAMB GOLD NO HUDDLE AUTO ROOKIE PSA 9"
+    },
+    {
+      "excelRow": 18,
+      "certNumber": "77331988",
+      "grader": "PSA",
+      "cardTitle": "2013 PANINI PRIZM KLAY THOMPSON ORANGE PRIZM PSA 9"
+    },
+    {
+      "excelRow": 19,
+      "certNumber": "92858554",
+      "grader": "PSA",
+      "cardTitle": "2020 DONRUSS OPTIC ANTHONY EDWARDS FANATICS BOX SET PSA 10"
+    },
+    {
+      "excelRow": 20,
+      "certNumber": "143361743",
+      "grader": "PSA",
+      "cardTitle": "2024 PRIZM BLACK CADE CUNNINGHAM AUTOGRAPH PSA 10"
+    },
+    {
+      "excelRow": 21,
+      "certNumber": "80014419",
+      "grader": "PSA",
+      "cardTitle": "2001 DONRUSS SIGNATURE BARRY BONDS AWARD WINNING SIGNATURES PSA 7"
+    },
+    {
+      "excelRow": 22,
+      "certNumber": "67531061",
+      "grader": "PSA",
+      "cardTitle": "2001 UPPER DECK EVOLVE BARRY BONDS SERIES 2 AUTOGRAPH PSA 8"
+    },
+    {
+      "excelRow": 23,
+      "certNumber": "88090650",
+      "grader": "PSA",
+      "cardTitle": "2002 SP AUTHENTIC BARRY BONDS CHIROGRAPHY PSA 8"
+    },
+    {
+      "excelRow": 24,
+      "certNumber": "70139687",
+      "grader": "PSA",
+      "cardTitle": "2020 PANINI MOSAIC JOE BURROW CAMO PINK RC PSA 10"
+    },
+    {
+      "excelRow": 25,
+      "certNumber": "133704178",
+      "grader": "PSA",
+      "cardTitle": "2024 PRIZM BLACK LUKA DONCIC PURPLE ICE PSA 10"
+    },
+    {
+      "excelRow": 26,
+      "certNumber": "101281918",
+      "grader": "PSA",
+      "cardTitle": "2024 TOPPS SAPPHIRE AARON JUDGE AUTO-BLACK SELECTIONS TOPPS CERTIFIED AUTOGRAPH ISSUE PSA 10"
+    },
+    {
+      "excelRow": 27,
+      "certNumber": "43947566",
+      "grader": "PSA",
+      "cardTitle": "2018 TOPPS UPDATE JUAN SOTO HANDS ON HIPS PSA 9"
+    },
+    {
+      "excelRow": 28,
+      "certNumber": "47990034",
+      "grader": "PSA",
+      "cardTitle": "2011 TOPPS UPDATE MIKE TROUT PSA 9"
+    },
+    {
+      "excelRow": 29,
+      "certNumber": "50998922",
+      "grader": "PSA",
+      "cardTitle": "2018 BOWMAN MEGA BOX RONALD ACUNA CHROME - TOWEL ON HEAD PSA 9"
+    },
+    {
+      "excelRow": 30,
+      "certNumber": "62609403",
+      "grader": "PSA",
+      "cardTitle": "2018 TOPPS RONALD ACUNA JR. BAT DOWN PSA 9"
+    },
+    {
+      "excelRow": 31,
+      "certNumber": "58538004",
+      "grader": "PSA",
+      "cardTitle": "2016 BOWMAN CHROME FERNANDO TATIS JR. PROSPECTS AUTOGRAPHS PSA 9"
+    },
+    {
+      "excelRow": 32,
+      "certNumber": "64816814",
+      "grader": "PSA",
+      "cardTitle": "2021 BOWMAN DRAFT JORDAN LAWLAR GOLD CHROME SAPPHIRE ED PSA 9"
+    },
+    {
+      "excelRow": 33,
+      "certNumber": "103685781",
+      "grader": "PSA",
+      "cardTitle": "2023 BOWMAN DRAFT WYATT LANGFORD REFRACTOR CHROME PRSPCT AU PSA 9"
+    },
+    {
+      "excelRow": 34,
+      "certNumber": "10426988",
+      "grader": "BGS",
+      "cardTitle": "2017-18 COURT KINGS DONOVAN MITCHELL FRESH PAINT AUTOGRAPHS I AUTOGRAPH 10 BGS 9"
+    },
+    {
+      "excelRow": 35,
+      "certNumber": "6794922",
+      "grader": "BGS",
+      "cardTitle": "2008-09 TOPPS CHROME DERRICK ROSE REFRACTORS NBA ROOKIE CARD BGS 9"
+    },
+    {
+      "excelRow": 36,
+      "certNumber": "11397861",
+      "grader": "BGS",
+      "cardTitle": "1998-99 SKYBOX PREMIUM SCOTTIE PIPPEN SOUL OF THE GAME BGS 8.5"
+    },
+    {
+      "excelRow": 37,
+      "certNumber": "3649038",
+      "grader": "BGS",
+      "cardTitle": "2000 CROWN ROYALE TOM BRADY ROOKIE BGS 9.5"
+    },
+    {
+      "excelRow": 38,
+      "certNumber": "11848677",
+      "grader": "BGS",
+      "cardTitle": "2018 TOPPS UPDATE RONALD ACUNA JR GOLD RC BGS 9.5"
+    },
+    {
+      "excelRow": 39,
+      "certNumber": "8869103",
+      "grader": "BGS",
+      "cardTitle": "2003-04 TOPPS CHROME LEBRON JAMES DRAFT PICK #1 BGS 9.5"
+    },
+    {
+      "excelRow": 40,
+      "certNumber": "9347740",
+      "grader": "BGS",
+      "cardTitle": "2014 TOPPS MUSEUM COLLECTION MIKE EVANS GOLD FRAMED MUSEUM COLLECTION AUTOGRAPHS #FAME BGS 10"
+    },
+    {
+      "excelRow": 41,
+      "certNumber": "11350519",
+      "grader": "BGS",
+      "cardTitle": "2015 PANINI FLAWLESS PEYTON MANNING RUBY PATCHES AUTOGRAPHS BRONCOS BGS 9.5"
+    },
+    {
+      "excelRow": 42,
+      "certNumber": "112275031",
+      "grader": "PSA",
+      "cardTitle": "2023 PRIZM BRANDIN PODZIEMSKI GOLD WAVE PSA 10"
+    },
+    {
+      "excelRow": 43,
+      "certNumber": "42670242",
+      "grader": "PSA",
+      "cardTitle": "1976 TOPPS WALTER PAYTON PSA 8"
+    },
+    {
+      "excelRow": 44,
+      "certNumber": "87990979",
+      "grader": "PSA",
+      "cardTitle": "2022 TOPPS CHROME SHOHEI OHTANI AQUA MINI DIAMOND REF. PSA 9"
+    },
+    {
+      "excelRow": 45,
+      "certNumber": "18407035",
+      "grader": "BGS",
+      "cardTitle": "2024 ABSOLUTE BARRY SANDERS GLASS BGS 10"
+    },
+    {
+      "excelRow": 46,
+      "certNumber": "145207029",
+      "grader": "PSA",
+      "cardTitle": "2024 PRIZM BLACK PAOLO BANCHERO AUTOGRAPH PSA 10"
+    },
+    {
+      "excelRow": 47,
+      "certNumber": "130986875",
+      "grader": "PSA",
+      "cardTitle": "2023 SELECT VICTOR WEMBANYAMA WHITE PRIZM DIE-CUT RC PSA 9"
+    },
+    {
+      "excelRow": 48,
+      "certNumber": "50366015",
+      "grader": "PSA",
+      "cardTitle": "2019 PANINI SPECTRA LEBRON JAMES CELESTIAL PSA 9"
+    },
+    {
+      "excelRow": 49,
+      "certNumber": "130986896",
+      "grader": "PSA",
+      "cardTitle": "2024 PRIZM DECA JAYLEN WELLS GOLD PRIZM SIGNATURE ROOKIE PSA 9"
+    },
+    {
+      "excelRow": 50,
+      "certNumber": "113618006",
+      "grader": "PSA",
+      "cardTitle": "2023 PRIZM GRADEY DICK ORANGE WAVE PSA 10"
+    },
+    {
+      "excelRow": 51,
+      "certNumber": "107718857",
+      "grader": "PSA",
+      "cardTitle": "2023 MOSAIC KLAY THOMPSON GENESIS PSA 10"
+    }
+  ],
+  "skipped": []
+}

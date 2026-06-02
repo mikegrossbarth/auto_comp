@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Local/generated runtime data
+work/
+node_modules/
+*.log
+
+# Browser automation profiles/caches
+cardladder-profile/
+cardladder-debug/
+
+# Local secrets
+.env
+*.pem
+*.p12
+*secret*
